@@ -38,6 +38,8 @@ ProdClub 想做的事很简单：
 
 首先你需要自己准备一个自己的账号，勿买卖他人账号。
 
+还没有账号：按 [ChatGPT 注册教程](https://prodclub.app/guides/chatgpt-zhuce/?ch=gh) 用自己的邮箱注册，不需要接码。
+
 需自备能正常访问 ChatGPT 官网。
 
 如果没有，先用这个工具顶一下：
@@ -102,9 +104,68 @@ https://prodclub.xyz/r/2RPK84
 ![](original-assets/L1yQb8K3Uo3Nw5xe9kDcXVBenHf.jpg)
 
 
+## 第三步：开通之后
+
+会员到账后，按顺序看这几篇就能用起来：
+
+- 刚上手：[ChatGPT 怎么用（网页版使用教程）](https://prodclub.app/guides/chatgpt-xinshou-rumen/?ch=gh)、[账单和续费日在哪看](https://prodclub.app/guides/chatgpt-zhangdan-diqu/?ch=gh)、[全部新手入门教程](https://prodclub.app/guides/category/xinshou/?ch=gh)
+- 用 Codex：[Codex 从入门到精通（4 个阶段 18 篇）](https://prodclub.app/guides/path/codex/?ch=gh)
+- 保护账号：[两步验证怎么开](https://prodclub.app/guides/chatgpt-liangbu-yanzheng/?ch=gh)，图文步骤见下一节
+
+遇到问题先查[疑难杂症](https://prodclub.app/guides/category/yinan/?ch=gh)，最近更新的几篇：
+
+| 问题 | 教程 |
+|---|---|
+| Codex 登录要手机号、登录失败 | [Codex 登录失败怎么办](https://prodclub.app/guides/codex-denglu/?ch=gh) |
+| 手机号提示无效、收不到验证码 | [Codex 手机号验证排查](https://prodclub.app/guides/codex-shoujihao-wuxiao/?ch=gh) |
+| Reconnecting 5/5 | [Codex 重连 5 次怎么办](https://prodclub.app/guides/codex-chonglian-5ci/?ch=gh) |
+| Selected model is at capacity | [Codex 模型爆满怎么办](https://prodclub.app/guides/codex-moxing-baoman/?ch=gh) |
+| 感觉变笨了 | [Codex 降智怎么办](https://prodclub.app/guides/codex-jiangzhi/?ch=gh) |
+| 验证器丢了登不上 | [2FA 丢失后的 MFA 申诉](https://prodclub.app/guides/chatgpt-mfa-shensu/?ch=gh) |
+| 担心封号 | [官方列出的封号原因与预防](https://prodclub.app/guides/chatgpt-fenghao-yuanyin/?ch=gh) |
+
+## Codex 接码登录 + 绑定两步验证
+
+Codex 登录时可能要求验证手机号，中国大陆 +86 号码不在支持范围内。没有支持地区的手机号时，可以先用长效接码完成登录，登录后立刻开两步验证，以后就不再依赖这个号码。
+
+### A. 接码登录
+
+<p align="center"><img src="guide-assets/jiema-steps.png" alt="Codex 接码登录五个步骤和注意事项" width="560" /></p>
+
+1. **先确认需不需要**：接码只用于 Codex 登录验证。先自己登录 Codex，弹出要手机号再买；注册或换设备登录 ChatGPT 用邮箱即可。
+2. **下单**：在 [ProdClub](https://prodclub.xyz/r/2RPK84) 选「长效接码」，号码付款后直接分配，到期时间见订单页。
+3. **在 Codex 填号码**：到要求手机号的那一页，国家选美国（+1），填入订单页的号码，发送方式选短信，不要选 WhatsApp。
+4. **取码**：验证码几秒内显示在订单页，不用刷新，填进 Codex 即完成登录。
+5. **以后再用**：有效期内（约一个月，以订单页为准）短信都留在订单页，同一账号再登录 Codex 要验证时还能收到。
+
+注意：
+
+- 一个号码只绑一个账号，多账号共用容易被风控。
+- 用 Google 登录时，Google 自己要的验证码收不到；Gmail、WhatsApp、Telegram 等其他平台也不行。
+- 网络环境不好时 OpenAI 可能不发码或登录失败，换一个网络环境再试。
+- 收到验证码后不能退款，到期即失效。有问题带 `po_` 开头的订单号找客服。
+
+号码提示无效或收不到码，看 [Codex 手机号验证排查](https://prodclub.app/guides/codex-shoujihao-wuxiao/?ch=gh)。
+
+### B. 绑定两步验证（2FA）
+
+路径：头像 → 设置 → 账户安全与登录 → 多因素身份验证 (MFA) → 身份验证器应用
+
+<p align="center"><img src="guide-assets/2fa-steps.webp" alt="ChatGPT 开启两步验证的四个步骤" width="560" /></p>
+
+1. **装验证器**：iPhone 到 App Store、安卓到 Google Play，搜「Google Authenticator」，认准开发者 Google LLC。打开时建议登录 Google 账号，换手机后能找回验证码。
+2. **打开设置**：登录 chatgpt.com，点左下角头像，进入「设置」。
+3. **开启身份验证器应用**：进入「账户安全与登录」，在「多因素身份验证 (MFA)」下打开「身份验证器应用」的开关，网页会弹出二维码。不要选短信验证。
+4. **扫码绑定**：在验证器里点「+」→「扫描二维码」，扫网页上的二维码，把 App 里的 6 位验证码填回网页，点验证。
+5. **保存恢复方式**：验证器登录 Google 账号做同步备份；页面给出备用代码的话一并保存，防止手机丢失后找不回账号。
+
+带截图的完整版：[ChatGPT 两步验证（2FA）怎么开](https://prodclub.app/guides/chatgpt-liangbu-yanzheng/?ch=gh)
+
 ## 重置雷达
 
 OpenAI 会不定期把所有付费用户的 Codex 额度重置一次，或者发一张重置卡。这里盯着公告，有消息就更新。
+
+最新重置记录见 [prodclub.app 的 Codex 重置雷达](https://prodclub.app/gh/#h-radar)。
 
 ![](original-assets/MCh5bEsfBo1AzwxPTdFcXZ19nkh.jpg)
 
