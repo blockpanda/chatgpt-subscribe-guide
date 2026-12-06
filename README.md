@@ -19,7 +19,7 @@ ProdClub 想做的事很简单：
 
 **我们承诺：全程质保，一卡一充，优质卡头，升级退差，服务全流程。**
 
-> 优惠开通：[ProdClub / 2RPK84](https://prodclub.xyz/r/2RPK84)
+> 优惠开通：[ProdClub / 2RPK84](https://prodclub.ai/r/2RPK84)
 
 
 # 「全流程跑通」支付宝/微信开通 GPT Plus/Pro ！
@@ -55,7 +55,7 @@ https://bajie.la/register?aff=zoAjO1nu
 
 #### 打开专属优惠链接，注意使用优惠码 2RPK84 (永久有效） 
 
-https://prodclub.xyz/r/2RPK84
+https://prodclub.ai/r/2RPK84
 
 #### 「有任何问题请直接联系客服，微信：_0xpanda 备注GPT 他们会辅助你解决问题」
 
